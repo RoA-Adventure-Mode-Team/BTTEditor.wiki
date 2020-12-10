@@ -1,7 +1,7 @@
 # Downloading the editor
 You can find the most recent version of the editor at the [Releases](https://github.com/RoA-Adventure-Mode-Team/BTTEditor/releases) page on this Github, and downloading the BTTEditor.zip file.
 
-Once this is finished downloading, extract the contents of the .zip file to the location you want to run the program from, and run "BTTEditor.exe" to run the program. You may have to 
+Once this is finished downloading, extract the contents of the .zip file to the location you want to run the program from, and run "BTTEditor.exe" to run the program. You may also have to download the required software, as described in the next section, before the application runs properly.
 
 # Required Software
 The BTT Editor requires the .NET Core 3.1 Runtime x86 and DirectX 9 to run properly.
