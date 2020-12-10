@@ -10,4 +10,7 @@ If you do not have .NET Core 3.1 installed, you will see the following dialog wh
 ![To run this application, you must install .NET Core. Would you like to download it now?](https://i.imgur.com/rNQ0w6T.png)
 
 This will take you to the [.NET Core Download Page](https://dotnet.microsoft.com/download/dotnet-core/3.1). From here, download the x86 version of the .NET Core Runtime. 
+
 ![.NET Core Runtime 3.1.10, Windows x86](https://i.imgur.com/TnyN1SS.png)
+
+While you likely already have DirectX installed on your PC, in case you don't, you can download the DirectX 9 Runtimes [Here](https://www.microsoft.com/en-us/download/details.aspx?id=8109).
