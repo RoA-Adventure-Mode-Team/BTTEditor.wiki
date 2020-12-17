@@ -13,3 +13,7 @@ Once you've created a new project, you may also want to import an existing BTT s
 The relevant section of code is found in update.gml after the line 'if get_btt_data{'
 Please only copy and paste the room_add function into the import dialog.
 ![](https://i.imgur.com/whCInZr.png)
+
+Additionally, earlier versions of the BTT example code contained multiplication, however, the import dialog can't parse arithmetic, so you may need to manually replace these values.
+
+_for example, if your stage data contained 163*16, you would replace that with 2608_
