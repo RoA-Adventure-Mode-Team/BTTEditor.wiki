@@ -9,3 +9,7 @@ From this point, create a new .btts file in the root folder for the workshop cha
 # Importing an Existing Stage
 Once you've created a new project, you may also want to import an existing BTT stage which is not in the .btts format. The BTT Editor contains a tool for importing stage data, which can be found by right clicking on the project in the projects list, and selecting "Import Rooms from Room Data". This will bring up a new window where you can paste the stage data code from an existing character, which can be used as a starting point for a new stage.
 ![](https://i.imgur.com/8fVq11d.png)
+
+The relevant section of code is found in update.gml after the line 'if get_btt_data{'
+Please only copy and paste the room_add function into the import dialog.
+![](https://i.imgur.com/whCInZr.png)
