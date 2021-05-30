@@ -5,3 +5,4 @@ The following pages will guide you through the process of installing the BTT Edi
 * [Creating a Project](https://github.com/RoA-Adventure-Mode-Team/BTTEditor/wiki/Creating-a-Project)
 * [Placing Articles](https://github.com/RoA-Adventure-Mode-Team/BTTEditor/wiki/Placing-Articles)
 * [Exporting Stage Data](https://github.com/RoA-Adventure-Mode-Team/BTTEditor/wiki/Exporting-Stage-Data)
+* [Creating Tilemaps](https://github.com/RoA-Adventure-Mode-Team/BTTEditor/wiki/Creating-Tilemaps)
